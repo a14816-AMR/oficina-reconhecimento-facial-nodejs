@@ -1,1 +1,10 @@
 # oficina-reconhecimento-facial-nodejs
+
+SENHA SUPABASE: Supabasezão
+
+DATA API url: https://lnxymliznpjgwugmhcvf.supabase.co/rest/v1/
+
+ANON PUBLIC: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxueHltbGl6bnBqZ3d1Z21oY3ZmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAwNjI2MTIsImV4cCI6MjA5NTYzODYxMn0.Rct6TcQ5qHzpKLkYiPfVAKwf_aGTJQRbtnNdTNmGzSs
+
+
+
